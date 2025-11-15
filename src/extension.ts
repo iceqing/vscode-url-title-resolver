@@ -67,4 +67,4 @@ function provideFeedback(urls: string[], titleInfos: TitleInfos) {
 	}
 }
 
-export function deactivate() {}
+export function deactivate() { /* no deactivate fn */ }
