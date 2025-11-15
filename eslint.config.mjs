@@ -21,6 +21,6 @@ export default [
     },
   },
   {
-    ignores: ["out/**", "node_modules/**", ".vscode-test/**"],
+    ignores: ["out/**", "node_modules/**", ".vscode-test/**", "dist/**"],
   },
 ];

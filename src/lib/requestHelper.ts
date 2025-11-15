@@ -64,7 +64,7 @@ function incrementError(errorStats: Map<string, number>, key: string) {
 
 function formatErrors(errorStats: Map<string, number>): string {
   let result = Array.from(errorStats.entries())
-    .map((pair) => (pair[1] > 1 ? `${pair[1]}x ${pair[0]}` : pair[0]))
+    .map((pair) => (pair[1] > 1 ? `${pair[1]}× ${pair[0]}` : pair[0]))
     .join(", ");
 
   return result;

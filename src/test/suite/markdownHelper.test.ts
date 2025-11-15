@@ -51,13 +51,13 @@ suite("markdownHelper Test Suite", () => {
     assert.strictEqual(result[0], testUrl);
   });
 
-  test("Given text with no URLs, replaceUrlsAndIncompleteLinks does not appy replacement", () => {
+  test("Given text with no URLs, replaceUrlsAndIncompleteLinks does not apply replacement", () => {
     const input = " no urls ";
     const result = replaceUrlsAndIncompleteLinks(input, (_) => undefined);
     assert.strictEqual(result, input);
   });
 
-  test("Given text with single plain URL and the callback returns undefined, replaceUrlsAndIncompleteLinks does not appy replacement", () => {
+  test("Given text with single plain URL and the callback returns undefined, replaceUrlsAndIncompleteLinks does not apply replacement", () => {
     const input = ` ${testUrl} `;
     const result = replaceUrlsAndIncompleteLinks(input, (_) => undefined);
     assert.strictEqual(result, input);

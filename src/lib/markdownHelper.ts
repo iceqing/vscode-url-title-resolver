@@ -255,9 +255,7 @@ function collectSkipsAndSpecialMatches(text: string): {
   }
 
   while (i < len) {
-    const ch = text[i];
     // Order: fenced code, inline code, HTML comment, HTML tag/autolink, markdown link
-    let next = i;
     const fencedEnd = scanFencedCode(i);
     if (fencedEnd !== i) {
       addSkip(i, fencedEnd);
